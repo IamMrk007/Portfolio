@@ -1,0 +1,1124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Mohammed Rayyan — Content & Social Media Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --black: #0a0a0a;
+    --white: #f5f3ef;
+    --grey-100: #1a1a1a;
+    --grey-200: #2a2a2a;
+    --grey-300: #3d3d3d;
+    --grey-400: #6b6b6b;
+    --grey-500: #9a9a9a;
+    --accent: #c8b560;
+    --accent-dim: #8a7a3a;
+    --red: #e03a3a;
+    --blue-dim: #1e2a38;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--black);
+    color: var(--white);
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 300;
+    line-height: 1.7;
+    overflow-x: hidden;
+  }
+
+  /* ─── NAV ─── */
+  nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 100;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.2rem 5vw;
+    background: rgba(10,10,10,0.85);
+    backdrop-filter: blur(14px);
+    border-bottom: 1px solid var(--grey-200);
+  }
+  nav .logo {
+    font-family: 'Syne', sans-serif;
+    font-weight: 800;
+    font-size: 1rem;
+    letter-spacing: 0.08em;
+    color: var(--accent);
+    text-transform: uppercase;
+  }
+  nav ul {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+  }
+  nav ul a {
+    text-decoration: none;
+    color: var(--grey-500);
+    font-size: 0.78rem;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    transition: color 0.2s;
+     
+  }
+  nav ul a:hover { color: var(--white); 
+}
+
+  /* ─── SECTIONS ─── */
+  section {
+    min-height: 100vh;
+    padding: 120px 5vw 80px;
+    border-bottom: 1px solid var(--grey-200);
+    position: relative;
+  }
+
+  /* ─── COVER ─── */
+  #cover {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: var(--black);
+    overflow: hidden;
+  }
+  #cover::before {
+    content: '';
+    position: absolute;
+    top: -20%;
+    right: -10%;
+    width: 55vw;
+    height: 55vw;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(200,181,96,0.06) 0%, transparent 70%);
+    pointer-events: none;
+  }
+  #cover::after {
+    content: '';
+    position: absolute;
+    bottom: 5%;
+    left: -5%;
+    width: 40vw;
+    height: 40vw;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(200,181,96,0.04) 0%, transparent 70%);
+    pointer-events: none;
+  }
+  .cover-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: var(--grey-200);
+    border: 1px solid var(--grey-300);
+    border-radius: 100px;
+    padding: 0.35rem 1rem;
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--accent);
+    width: fit-content;
+    margin-bottom: 2.5rem;
+    animation: fadeUp 0.8s ease both;
+  }
+  .cover-badge::before {
+    content: '';
+    display: block;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--accent);
+  }
+  .cover-name {
+    font-family: 'DM Serif Display', serif;
+    font-size: clamp(3.5rem, 9vw, 8rem);
+    line-height: 0.95;
+    letter-spacing: -0.02em;
+    color: var(--white);
+    animation: fadeUp 0.8s 0.15s ease both;
+  }
+  .cover-name em {
+    font-style: italic;
+    color: var(--accent);
+  }
+  .cover-title {
+    font-family: 'Syne', sans-serif;
+    font-size: clamp(0.75rem, 1.5vw, 0.95rem);
+    font-weight: 600;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--grey-400);
+    margin-top: 1.5rem;
+    margin-bottom: 2.5rem;
+    animation: fadeUp 0.8s 0.3s ease both;
+  }
+  .cover-tagline {
+    font-family: 'DM Serif Display', serif;
+    font-style: italic;
+    font-size: clamp(1.1rem, 2.5vw, 1.6rem);
+    color: var(--grey-500);
+    max-width: 640px;
+    border-left: 2px solid var(--accent);
+    padding-left: 1.5rem;
+    margin-bottom: 3rem;
+    animation: fadeUp 0.8s 0.45s ease both;
+  }
+  .cover-pills {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    animation: fadeUp 0.8s 0.6s ease both;
+  }
+  .pill {
+    border: 1px solid var(--grey-300);
+    border-radius: 100px;
+    padding: 0.45rem 1.2rem;
+    font-size: 0.78rem;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    color: var(--grey-400);
+  }
+  .pill-accent {
+    border-color: var(--accent-dim);
+    color: var(--accent);
+    background: rgba(200,181,96,0.07);
+  }
+  /* ─── SECTION CHROME ─── */
+  .section-num {
+    font-family: 'DM Serif Display', serif;
+    font-style: italic;
+    font-size: 0.78rem;
+    color: var(--accent);
+    letter-spacing: 0.1em;
+    margin-bottom: 0.5rem;
+  }
+  .section-title {
+    font-family: 'Syne', sans-serif;
+    font-size: clamp(1.8rem, 4vw, 3rem);
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+    margin-bottom: 3rem;
+  }
+  .section-title span {
+    color: var(--accent);
+  }
+  .divider {
+    width: 40px;
+    height: 2px;
+    background: var(--accent);
+    margin-bottom: 2rem;
+  }
+
+  /* ─── ABOUT ─── */
+  #about .content-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: start;
+  }
+  .about-text {
+    font-size: 1.05rem;
+    color: var(--grey-500);
+    line-height: 1.85;
+  }
+  .about-text strong {
+    color: var(--white);
+    font-weight: 500;
+  }
+  .stat-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+  }
+  .stat-card {
+    background: var(--grey-100);
+    border: 1px solid var(--grey-200);
+    border-radius: 12px;
+    padding: 1.5rem;
+  }
+  .stat-label {
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--grey-400);
+    margin-bottom: 0.5rem;
+  }
+  .stat-value {
+    font-family: 'DM Serif Display', serif;
+    font-size: 1.3rem;
+    color: var(--white);
+  }
+
+  /* ─── SKILLS ─── */
+  #skills .skills-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+  }
+  .skill-item {
+    background: var(--grey-100);
+    border: 1px solid var(--grey-200);
+    border-radius: 12px;
+    padding: 1.8rem;
+    display: flex;
+    gap: 1.2rem;
+    align-items: flex-start;
+    transition: border-color 0.2s, transform 0.2s;
+  }
+  .skill-item:hover {
+    border-color: var(--accent-dim);
+    transform: translateY(-3px);
+  }
+  .skill-icon {
+    font-size: 1.4rem;
+    min-width: 36px;
+  }
+  .skill-text strong {
+    display: block;
+    font-family: 'Syne', sans-serif;
+    font-weight: 700;
+    font-size: 0.92rem;
+    margin-bottom: 0.3rem;
+    color: var(--white);
+  }
+  .skill-text span {
+    font-size: 0.83rem;
+    color: var(--grey-400);
+  }
+
+  /* ─── SAMPLES ─── */
+  #samples .samples-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+  }
+  .sample-card {
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid var(--grey-200);
+    transition: transform 0.25s, border-color 0.25s;
+  }
+  .sample-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--accent-dim);
+  }
+  .sample-visual {
+    padding: 2.5rem 2rem;
+    min-height: 220px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+  }
+  .sample-visual.zomato {
+    background: linear-gradient(145deg, #c62828, #8b0000);
+  }
+  .sample-visual.netflix {
+    background: linear-gradient(145deg, #0a0a0a, #1a0a00);
+    border-bottom: 1px solid #222;
+  }
+  .sample-visual.nike {
+    background: #0a0a0a;
+    border-bottom: 1px solid #1c1c1c;
+  }
+  .sample-concept {
+    font-family: 'DM Serif Display', serif;
+    font-size: 1.3rem;
+    line-height: 1.3;
+    color: white;
+    margin-bottom: 0.7rem;
+  }
+  .sample-caption {
+    font-size: 0.82rem;
+    color: rgba(255,255,255,0.6);
+    font-style: italic;
+  }
+  .sample-info {
+    background: var(--grey-100);
+    padding: 1.5rem;
+  }
+  .sample-brand {
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 0.4rem;
+  }
+  .sample-why {
+    font-size: 0.82rem;
+    color: var(--grey-400);
+    line-height: 1.6;
+  }
+  .sample-tags {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    margin-top: 1rem;
+  }
+  .tag {
+    font-size: 0.65rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 0.25rem 0.65rem;
+    border-radius: 100px;
+    background: var(--grey-200);
+    color: var(--grey-400);
+  }
+
+  /* ─── REELS ─── */
+  #reels .reels-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+  }
+  .reel-card {
+    background: var(--grey-100);
+    border: 1px solid var(--grey-200);
+    border-radius: 16px;
+    overflow: hidden;
+    transition: transform 0.25s, border-color 0.25s;
+  }
+  .reel-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--accent-dim);
+  }
+  .reel-header {
+    padding: 2rem;
+    background: var(--grey-200);
+    border-bottom: 1px solid var(--grey-300);
+  }
+  .reel-number {
+    font-family: 'DM Serif Display', serif;
+    font-style: italic;
+    font-size: 0.78rem;
+    color: var(--accent);
+    margin-bottom: 0.5rem;
+  }
+  .reel-title {
+    font-family: 'Syne', sans-serif;
+    font-weight: 800;
+    font-size: 1.2rem;
+    line-height: 1.2;
+  }
+  .reel-body {
+    padding: 1.5rem 2rem 2rem;
+  }
+  .reel-story {
+    margin-bottom: 1.2rem;
+  }
+  .reel-beat {
+    display: flex;
+    align-items: baseline;
+    gap: 0.8rem;
+    margin-bottom: 0.6rem;
+  }
+  .beat-time {
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--accent);
+    min-width: 48px;
+  }
+  .beat-desc {
+    font-size: 0.88rem;
+    color: var(--white);
+  }
+  .reel-why {
+    font-size: 0.82rem;
+    color: var(--grey-400);
+    line-height: 1.65;
+    padding-top: 1rem;
+    border-top: 1px solid var(--grey-200);
+  }
+
+  /* ─── TREND ─── */
+  #trend .trend-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+  }
+  .trend-block {
+    background: var(--grey-100);
+    border: 1px solid var(--grey-200);
+    border-radius: 16px;
+    padding: 2rem;
+  }
+  .trend-block-title {
+    font-family: 'Syne', sans-serif;
+    font-weight: 700;
+    font-size: 0.78rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 1rem;
+  }
+  .trend-block p {
+    font-size: 0.9rem;
+    color: var(--grey-400);
+    line-height: 1.8;
+  }
+  .brand-row {
+    display: flex;
+    gap: 0.8rem;
+    margin-top: 1rem;
+    flex-wrap: wrap;
+  }
+  .brand-chip {
+    padding: 0.3rem 0.9rem;
+    border-radius: 100px;
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+  }
+  .chip-red { background: rgba(224,58,58,0.15); color: #e87a7a; }
+  .chip-dark { background: rgba(255,255,255,0.06); color: var(--grey-400); }
+
+  .insight-card {
+    grid-column: 1 / -1;
+    background: linear-gradient(135deg, rgba(200,181,96,0.08), rgba(200,181,96,0.02));
+    border: 1px solid var(--accent-dim);
+    border-radius: 16px;
+    padding: 2rem 2.5rem;
+    display: flex;
+    align-items: flex-start;
+    gap: 1.5rem;
+  }
+  .insight-icon {
+    font-size: 1.8rem;
+    min-width: 40px;
+  }
+  .insight-label {
+    font-family: 'Syne', sans-serif;
+    font-weight: 700;
+    font-size: 0.72rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 0.5rem;
+  }
+  .insight-text {
+    font-size: 0.95rem;
+    color: var(--white);
+    line-height: 1.8;
+  }
+
+  /* ─── IDEAS ─── */
+  #ideas .ideas-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+  }
+  .idea-card {
+    background: var(--grey-100);
+    border: 1px solid var(--grey-200);
+    border-radius: 16px;
+    padding: 2rem;
+    transition: border-color 0.2s, transform 0.2s;
+  }
+  .idea-card:hover {
+    border-color: var(--accent-dim);
+    transform: translateY(-3px);
+  }
+  .idea-num {
+    font-family: 'DM Serif Display', serif;
+    font-style: italic;
+    font-size: 2.5rem;
+    color: var(--grey-300);
+    line-height: 1;
+    margin-bottom: 1rem;
+  }
+  .idea-title {
+    font-family: 'Syne', sans-serif;
+    font-weight: 700;
+    font-size: 1rem;
+    margin-bottom: 0.6rem;
+    color: var(--white);
+  }
+  .idea-desc {
+    font-size: 0.85rem;
+    color: var(--grey-400);
+    line-height: 1.75;
+  }
+  /* ─── VISUAL NOTES ─── */
+  #visuals .visuals-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+  }
+  .visual-card {
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid var(--grey-200);
+  }
+  .visual-preview {
+    padding: 2rem;
+    min-height: 160px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 0.5rem;
+  }
+  .vp-zomato { background: linear-gradient(135deg, #b71c1c, #7f0000); }
+  .vp-netflix { background: linear-gradient(135deg, #0d0d0d, #1a1000); }
+  .vp-nike    { background: #000; }
+  .vp-reel    { background: linear-gradient(135deg, #0a0a0a, #151520); border: 1px solid #1e1e30; }
+
+  .vp-text-main {
+    font-family: 'DM Serif Display', serif;
+    font-size: 1.4rem;
+    color: white;
+    line-height: 1.2;
+  }
+  .vp-text-sub {
+    font-size: 0.78rem;
+    color: rgba(255,255,255,0.45);
+  }
+  .vp-text-accent {
+    font-family: 'Syne', sans-serif;
+    font-weight: 800;
+    font-size: 1.6rem;
+    color: white;
+    letter-spacing: -0.02em;
+    line-height: 1.15;
+  }
+
+  .visual-notes {
+    background: var(--grey-100);
+    padding: 1.2rem 1.5rem;
+  }
+  .visual-notes-title {
+    font-family: 'Syne', sans-serif;
+    font-weight: 700;
+    font-size: 0.75rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 0.6rem;
+  }
+  .visual-notes ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+  .visual-notes li {
+    font-size: 0.8rem;
+    color: var(--grey-400);
+    padding-left: 1rem;
+    position: relative;
+  }
+  .visual-notes li::before {
+    content: '–';
+    position: absolute;
+    left: 0;
+    color: var(--accent-dim);
+  }
+
+  /* ─── CONTACT ─── */
+  #contact {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    min-height: 80vh;
+    background: var(--black);
+  }
+  .contact-headline {
+    font-family: 'DM Serif Display', serif;
+    font-size: clamp(2.5rem, 7vw, 6rem);
+    line-height: 1;
+    letter-spacing: -0.02em;
+    margin-bottom: 1.5rem;
+  }
+  .contact-headline em {
+    font-style: italic;
+    color: var(--accent);
+  }
+  .contact-sub {
+    font-size: 1rem;
+    color: var(--grey-400);
+    max-width: 480px;
+    margin: 0 auto 3rem;
+  }
+  .contact-info {
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+    flex-wrap: wrap;
+  }
+  .contact-item {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+  }
+  .contact-label {
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+  .contact-value {
+    font-family: 'Syne', sans-serif;
+    font-weight: 600;
+    font-size: 1rem;
+    color: var(--white);
+  }
+  .contact-closing {
+    margin-top: 4rem;
+    font-family: 'DM Serif Display', serif;
+    font-style: italic;
+    font-size: 0.95rem;
+    color: var(--grey-400);
+  }
+
+  /* ─── ANIMATIONS ─── */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(24px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  .fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+  }
+  .fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* ─── SCROLLBAR ─── */
+  ::-webkit-scrollbar { width: 4px; }
+  ::-webkit-scrollbar-track { background: var(--black); }
+  ::-webkit-scrollbar-thumb { background: var(--grey-300); border-radius: 4px; }
+
+  /* ─── RESPONSIVE ─── */
+  @media (max-width: 900px) {
+    #about .content-grid,
+    #trend .trend-grid,
+    #samples .samples-grid,
+    #reels .reels-grid,
+    #ideas .ideas-grid,
+    #visuals .visuals-grid { grid-template-columns: 1fr; }
+    nav ul { display: none; }
+  }
+</style>
+</head>
+<body>
+    <!-- NAV -->
+<nav>
+  <div class="logo">MR</div>
+  <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#samples">Samples</a></li>
+    <li><a href="#reels">Reels</a></li>
+    <li><a href="#trend">Trends</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- ─────────────────────── COVER ─────────────────────── -->
+<section id="cover">
+  <div class="cover-badge">Content &amp; Social Media Portfolio</div>
+  <h1 class="cover-name">Mohammed<br><em>Rayyan</em></h1>
+  <p class="cover-title">Content Strategist · Social Media · Trend Intelligence</p>
+  <p class="cover-tagline">Turning trends into content. Building ideas that people actually engage with.</p>
+  <div class="cover-pills">
+    <span class="pill">Final-Year B.Tech CSE</span>
+    <span class="pill pill-accent">Immediate Joiner</span>
+    <span class="pill">Fresher</span>
+  </div>
+</section>
+
+<!-- ─────────────────────── ABOUT ─────────────────────── -->
+<section id="about">
+  <div class="section-num fade-in">01 — Profile</div>
+  <h2 class="section-title fade-in">About <span>Me</span></h2>
+  <div class="content-grid">
+    <div>
+      <p class="about-text fade-in">
+        I'm a final-year <strong>B.Tech CSE student</strong> with a genuine obsession for how content moves through the internet. Not just what performs, but <strong>why</strong> it performs the psychology behind a scroll stop, the timing behind a viral reel, the copy that earns a save.<br><br>
+        Where most people consume content passively, I break it down. I look at what formats are getting traction, which narratives are resonating, and how brands are positioning themselves inside cultural moments.<br><br>
+        My background in tech gives me an <strong>analytical edge</strong> I think in systems. My interest in people gives me the <strong>human angle</strong>  I know what they feel. That combination is exactly what great content strategy needs.
+      </p>
+    </div>
+    <div class="stat-grid fade-in">
+      <div class="stat-card">
+        <div class="stat-label">Background</div>
+        <div class="stat-value">B.Tech CSE</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Availability</div>
+        <div class="stat-value">Immediate</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Focus Area</div>
+        <div class="stat-value">Short-Form & Trend Content</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Strength</div>
+        <div class="stat-value">Ideation + Execution</div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- ─────────────────────── SKILLS ─────────────────────── -->
+<section id="skills">
+  <div class="section-num fade-in">02 — Capabilities</div>
+  <h2 class="section-title fade-in">What I <span>Can Do</span></h2>
+  <div class="skills-list">
+    <div class="skill-item fade-in">
+      <div class="skill-icon">⚡</div>
+      <div class="skill-text">
+        <strong>Trend Identification</strong>
+        <span>Spotting format and audio trends early — before they saturate — and mapping them to brand moments.</span>
+      </div>
+    </div>
+    <div class="skill-item fade-in">
+      <div class="skill-icon">🎯</div>
+      <div class="skill-text">
+        <strong>Relatable, Shareable Content</strong>
+        <span>Writing hooks and concepts that make people stop, laugh, save, or share without thinking twice.</span>
+      </div>
+    </div>
+    <div class="skill-item fade-in">
+      <div class="skill-icon">📹</div>
+      <div class="skill-text">
+        <strong>Reel Concept Development</strong>
+        <span>Building structured reel ideas: hook, beat, emotional payoff — scripted to work in under 30 seconds.</span>
+      </div>
+    </div>
+    <div class="skill-item fade-in">
+      <div class="skill-icon">🔄</div>
+      <div class="skill-text">
+        <strong>Dual-Lens Thinking</strong>
+        <span>Switching between brand voice and audience mindset — understanding what needs to be said vs what will actually land.</span>
+      </div>
+    </div>
+    <div class="skill-item fade-in">
+      <div class="skill-icon">📐</div>
+      <div class="skill-text">
+        <strong>Campaign Consistency</strong>
+        <span>Maintaining content rhythm, tone, and visual identity across formats without losing engagement.</span>
+      </div>
+    </div>
+    <div class="skill-item fade-in">
+      <div class="skill-icon">📊</div>
+      <div class="skill-text">
+        <strong>Social Campaign Structuring</strong>
+        <span>Developing post series, content calendars, and launch sequences with clear narrative progression.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────────────────── SAMPLES ─────────────────────── -->
+<section id="samples">
+  <div class="section-num fade-in">03 — Content Samples</div>
+  <h2 class="section-title fade-in">Mini <span>Case Studies</span></h2>
+  <div class="samples-grid">
+
+    <div class="sample-card fade-in">
+      <div class="sample-visual zomato">
+        <div class="sample-concept">Ordered ₹200. Total? ₹347.</div>
+        <div class="sample-caption">Bas thoda sa extra hai 🥲</div>
+      </div>
+      <div class="sample-info">
+        <div class="sample-brand">Meme Marketing — Zomato Style</div>
+        <p class="sample-why">This works because it triggers instant recognition. Every person who's ever ordered online has felt this exact moment of betrayal. The Hindi caption keeps it human, lowers the barrier, and makes it feel like a friend complaining — not a brand advertising. Relatability + light humour = high share rate.</p>
+        <div class="sample-tags">
+          <span class="tag">Relatable</span>
+          <span class="tag">Meme Format</span>
+          <span class="tag">High Share</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="sample-card fade-in">
+      <div class="sample-visual netflix">
+        <div class="sample-concept">Started one episode.<br>Watched the whole season.</div>
+        <div class="sample-caption">Self-control left the chat 💀</div>
+      </div>
+      <div class="sample-info">
+        <div class="sample-brand">Trend-Based Content — Netflix Style</div>
+        <p class="sample-why">This taps into the binge culture that Netflix's entire product is built on. By making the audience the subject of the joke, the brand becomes part of their identity — not an outsider selling to them. The format is familiar, the emotion is universal, and the caption is the kind of thing people forward to others immediately.</p>
+        <div class="sample-tags">
+          <span class="tag">Binge Culture</span>
+          <span class="tag">Identity Play</span>
+          <span class="tag">Saveable</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="sample-card fade-in">
+      <div class="sample-visual nike">
+        <div class="sample-concept" style="color: #f5f3ef; font-size: 1.5rem; letter-spacing: -0.01em;">No motivation.<br>Just discipline.</div>
+        <div class="sample-caption" style="color: rgba(245,243,239,0.4); font-style: normal; font-size: 0.78rem; letter-spacing: 0.06em; text-transform: uppercase;">You won't always feel like it. Do it anyway.</div>
+      </div>
+      <div class="sample-info">
+        <div class="sample-brand">Minimal Brand Content — Nike Style</div>
+        <p class="sample-why">Minimal design carries maximum weight here. No clutter, no fluff — just a sharp truth that the audience already knows but needs to hear. Clean typography and a black background make this instantly screenshot-worthy. The audience saves it for themselves; the brand earns earned media without spending a rupee.</p>
+        <div class="sample-tags">
+          <span class="tag">Minimal</span>
+          <span class="tag">Motivational</span>
+          <span class="tag">Saveable</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+<!-- ─────────────────────── REELS ─────────────────────── -->
+<section id="reels">
+  <div class="section-num fade-in">04 — Reel Concepts</div>
+  <h2 class="section-title fade-in">3 Reel <span>Ideas</span></h2>
+  <div class="reels-grid">
+
+    <div class="reel-card fade-in">
+      <div class="reel-header">
+        <div class="reel-number">Reel 01</div>
+        <div class="reel-title">The Salary Reality</div>
+      </div>
+      <div class="reel-body">
+        <div class="reel-story">
+          <div class="reel-beat">
+            <span class="beat-time">Day 1</span>
+            <span class="beat-desc">Treating friends, ordering premium, big plans.</span>
+          </div>
+          <div class="reel-beat">
+            <span class="beat-time">Day 3</span>
+            <span class="beat-desc">Counting change, skipping cab, maggi for dinner.</span>
+          </div>
+        </div>
+        <p class="reel-why">Every working person — and every student watching a working person — knows this arc. The contrast is fast, visual, and funny without needing dialogue. Trending audio with a quick edit makes this endlessly shareable. High save rate from people who want to send it to coworkers.</p>
+      </div>
+    </div>
+
+    <div class="reel-card fade-in">
+      <div class="reel-header">
+        <div class="reel-number">Reel 02</div>
+        <div class="reel-title">Student Life Loop</div>
+      </div>
+      <div class="reel-body">
+        <div class="reel-story">
+          <div class="reel-beat">
+            <span class="beat-time">9:00 PM</span>
+            <span class="beat-desc">Opens books. Full sincerity. Highlighters out.</span>
+          </div>
+          <div class="reel-beat">
+            <span class="beat-time">9:04 PM</span>
+            <span class="beat-desc">Scrolling Instagram. Deep in a stranger's story highlights.</span>
+          </div>
+        </div>
+        <p class="reel-why">This has a built-in audience of millions — every student aged 16–25 recognises this loop in themselves. The moment is hyper-specific (the 4-minute gap is the joke), which is exactly what makes it land. A brand like a food delivery app, stationery brand, or ed-tech platform can own this format authentically.</p>
+      </div>
+    </div>
+
+    <div class="reel-card fade-in">
+      <div class="reel-header">
+        <div class="reel-number">Reel 03</div>
+        <div class="reel-title">Trend Hijack</div>
+      </div>
+      <div class="reel-body">
+        <div class="reel-story">
+          <div class="reel-beat">
+            <span class="beat-time">Trend</span>
+            <span class="beat-desc">Viral audio about waiting for something / giving up.</span>
+          </div>
+          <div class="reel-beat">
+            <span class="beat-time">Brand Twist</span>
+            <span class="beat-desc">Food delivery app: "waiting for food vs the doorbell".</span>
+          </div>
+        </div>
+        <p class="reel-why">Trend hijacking earns reach without spending on discovery. Using an audio that's already getting algorithmic push, then anchoring it to a relatable brand moment, creates a shortcut to virality. The key is the twist being tight enough to feel intentional — not forced. This is a repeatable content playbook for any brand.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+<!-- ─────────────────────── TREND ─────────────────────── -->
+<section id="trend">
+  <div class="section-num fade-in">05 — Trend Intelligence</div>
+  <h2 class="section-title fade-in">Relatable <span>Short-Form Content</span></h2>
+  <div class="trend-grid">
+    <div class="trend-block fade-in">
+      <div class="trend-block-title">What the Trend Is</div>
+      <p>Brands are ditching polished, aspirational content in favour of content that sounds like it came from a group chat. Lowercase captions. Self-aware humour. Admitting flaws. The visual language of memes — applied to marketing.</p>
+    </div>
+    <div class="trend-block fade-in">
+      <div class="trend-block-title">Why It's Growing</div>
+      <p>Audiences have become immune to traditional advertising. When a brand posts something that sounds like a friend, not a company, it bypasses the mental ad-blocker. Engagement isn't driven by production budget anymore — it's driven by honesty and timing.</p>
+    </div>
+    <div class="trend-block fade-in">
+      <div class="trend-block-title">How Brands Are Using It</div>
+      <p>Zomato complains about its own platform. Swiggy jokes about how often people order instead of cooking. Netflix turns its own product into the villain in a funny way. The common thread: they all make the audience feel seen, not sold to.</p>
+      <div class="brand-row">
+        <span class="brand-chip chip-red">Zomato</span>
+        <span class="brand-chip chip-dark">Swiggy</span>
+        <span class="brand-chip chip-dark">Netflix</span>
+      </div>
+    </div>
+    <div class="trend-block fade-in">
+      <div class="trend-block-title">The Underlying Mechanic</div>
+      <p>These brands have realised that people share what reflects them — not what impresses them. Content that makes someone say "lol this is literally me" gets forwarded to three friends before the brand even registers it was shared.</p>
+    </div>
+
+    <div class="insight-card fade-in">
+      <div class="insight-icon">💡</div>
+      <div>
+        <div class="insight-label">Personal Insight</div>
+        <p class="insight-text">The most effective content doesn't feel like content. It feels like a moment someone captured. The best brands right now are essentially running a social media account that happens to have a product — not a product that happens to have a social media account. That shift in mindset is everything.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────────────────── IDEAS ─────────────────────── -->
+<section id="ideas">
+  <div class="section-num fade-in">06 — For Perception Media</div>
+  <h2 class="section-title fade-in">Content <span>Ideas</span></h2>
+  <div class="ideas-grid">
+    <div class="idea-card fade-in">
+      <div class="idea-num">01</div>
+      <div class="idea-title">Behind the Scenes of Viral</div>
+      <p class="idea-desc">A series that breaks down why specific pieces of content went viral — not with jargon, but with clear, honest breakdowns. Timing, format, hook, emotion. This positions Perception Media as a brand that understands the mechanics of the internet, not just the output.</p>
+    </div>
+    <div class="idea-card fade-in">
+      <div class="idea-num">02</div>
+      <div class="idea-title">Trend Breakdown Series</div>
+      <p class="idea-desc">A weekly short-form series dissecting one current trend — what it is, where it came from, which brands have used it well, and a quick template for replication. Educational + practical. Builds authority and gives the audience a reason to follow consistently.</p>
+    </div>
+    <div class="idea-card fade-in">
+      <div class="idea-num">03</div>
+      <div class="idea-title">Trend-to-Brand Translation</div>
+      <p class="idea-desc">Take a trending format — a meme, a sound, a visual style — and show exactly how a real brand could plug into it. Before/after format. It demonstrates creative thinking in real-time, and serves as both a portfolio piece and a pitching tool for client acquisition.</p>
+    </div>
+    <div class="idea-card fade-in">
+      <div class="idea-num">04</div>
+      <div class="idea-title">Day in the Life — Content Creator</div>
+      <p class="idea-desc">A raw, honest look at what creating content actually looks like — the research, the failed ideas, the revision loops, the one take that finally worked. Humanises the agency, builds trust with the audience, and performs well because it's rare. Most agencies only show the polished end product.</p>
+    </div>
+  </div>
+</section>
+<!-- ─────────────────────── VISUALS ─────────────────────── -->
+<section id="visuals">
+  <div class="section-num fade-in">07 — Visual Design Notes</div>
+  <h2 class="section-title fade-in">Design <span>Reference</span></h2>
+  <div class="visuals-grid">
+
+    <div class="visual-card fade-in">
+      <div class="visual-preview vp-zomato">
+        <div class="vp-text-main">₹200 became ₹347</div>
+        <div class="vp-text-sub">Bas thoda sa extra hai 🥲</div>
+      </div>
+      <div class="visual-notes">
+        <div class="visual-notes-title">Zomato Meme — Canva Notes</div>
+        <ul>
+          <li>Background: deep red (#b71c1c) gradient</li>
+          <li>Font: bold white sans-serif, large centre-aligned</li>
+          <li>Caption below in smaller, lighter weight</li>
+          <li>No border, no extra decoration — let the text breathe</li>
+          <li>Format: 1080×1080 square</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="visual-card fade-in">
+      <div class="visual-preview vp-netflix">
+        <div class="vp-text-main" style="color:rgba(255,255,255,0.9)">One more episode...</div>
+        <div class="vp-text-sub">Self-control left the chat 💀</div>
+      </div>
+      <div class="visual-notes">
+        <div class="visual-notes-title">Netflix Post — Canva Notes</div>
+        <ul>
+          <li>Background: near-black with a warm dark undertone</li>
+          <li>Font: serif or cinematic display typeface, white</li>
+          <li>Caption in smaller, greyed-out weight beneath</li>
+          <li>Optional: faint red gradient glow in one corner</li>
+          <li>Format: 1080×1080 or 9:16 story format</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="visual-card fade-in">
+      <div class="visual-preview vp-nike">
+        <div class="vp-text-accent">No motivation.<br>Just discipline.</div>
+        <div class="vp-text-sub" style="margin-top:0.5rem; font-size:0.68rem; letter-spacing:0.1em; text-transform:uppercase;">You won't always feel like it. Do it anyway.</div>
+      </div>
+      <div class="visual-notes">
+        <div class="visual-notes-title">Nike Post — Canva Notes</div>
+        <ul>
+          <li>Background: pure black (#000000)</li>
+          <li>Primary text: white, bold geometric/condensed font</li>
+          <li>Secondary line: smaller, spaced-out uppercase tracking</li>
+          <li>Zero decoration — typography does all the work</li>
+          <li>Format: 1080×1080, or 4:5 portrait for feed</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="visual-card fade-in">
+      <div class="visual-preview vp-reel">
+        <div class="vp-text-accent" style="font-size:1.8rem; color: var(--accent);">Day 1: Rich</div>
+        <div class="vp-text-accent" style="font-size:1.8rem;">Day 3: Broke</div>
+        <div class="vp-text-sub" style="margin-top:0.5rem;">Salary week reality 💀</div>
+      </div>
+      <div class="visual-notes">
+        <div class="visual-notes-title">Reel Cover — Canva Notes</div>
+        <ul>
+          <li>Background: dark grey or near-black</li>
+          <li>Day 1 text: gold/yellow — victory tone</li>
+          <li>Day 3 text: white — deflated, matter-of-fact</li>
+          <li>Large, bold, stacked — maximum scroll-stopping contrast</li>
+          <li>Format: 9:16 vertical for Reels/Shorts cover</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+</section>
+<!-- ─────────────────────── CONTACT ─────────────────────── -->
+<section id="contact">
+  <h2 class="contact-headline fade-in">Let's make<br><em>something good.</em></h2>
+  <p class="contact-sub fade-in">Ready to learn, execute, and grow — from day one.</p>
+  <div class="contact-info fade-in">
+    <div class="contact-item">
+      <span class="contact-label">Name</span>
+      <span class="contact-value">Mohammed Rayyan</span>
+    </div>
+    <div class="contact-item">
+      <span class="contact-label">Email</span>
+      <span class="contact-value">rayyanmrk903@gmail.com</span>
+    </div>
+    <div class="contact-item">
+      <span class="contact-label">Availability</span>
+      <span class="contact-value">Immediate Joiner</span>
+    </div>
+  </div>
+  <p class="contact-closing fade-in">Mohammed Rayyan — Content &amp; Social Media Portfolio · 2025</p>
+</section>
+
+<script>
+  // Scroll-triggered fade-ins
+  const observer = new IntersectionObserver(
+    entries => entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); }),
+    { threshold: 0.12 }
+  );
+  document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+</script>
+</body>
+</html>
